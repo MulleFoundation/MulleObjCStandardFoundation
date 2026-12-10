@@ -1,3 +1,10 @@
+### 0.25.1
+
+
+
+* Fix mulle-sde links in README to point to the current documentation site
+* Add the BSD license header to mulle-foundation-startup-private.inc
+
 ## 0.25.0
 
 

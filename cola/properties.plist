@@ -10,6 +10,7 @@
       repo="MulleObjCStandardFoundation";
       homepage="https://github.com/MulleFoundation/MulleObjCStandardFoundation";
       license="BSD-3-Clause";
+      version="0.25.1";
    };
    dependencies =
    (
