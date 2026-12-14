@@ -31,7 +31,8 @@ int main( int argc, const char * argv[])
 
    i = 0;
    strings[ i++] = MulleObjCTaggedPointerChar5StringWithASCIICharacters( "PST", 3);
-   strings[ i++] = MulleObjCTaggedPointerChar7StringWithASCIICharacters( "PST", 3);
+   if( MulleObjCChar7TPSIndex <= mulle_objc_get_taggedpointer_mask())
+      strings[ i++] = MulleObjCTaggedPointerChar7StringWithASCIICharacters( "PST", 3);
 #ifdef HAVE_FIXED_LENGTH_ASCII_SUBCLASSES
    strings[ i++] = [[_MulleObjC03LengthASCIIString newWithASCIICharacters:"PST"
                                                                    length:3] autorelease];
