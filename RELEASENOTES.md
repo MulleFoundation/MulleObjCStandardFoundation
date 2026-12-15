@@ -2,6 +2,11 @@
 
 
 
+* Only include the Char7 tagged pointer string in NSString hash tests when the runtime's tagged pointer mask supports Char7 indices
+
+
+
+
 * Fix mulle-sde links in README to point to the current documentation site
 * Add the BSD license header to mulle-foundation-startup-private.inc
 
